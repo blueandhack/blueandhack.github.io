@@ -1,11 +1,11 @@
 name: Limbowatch
 
-# Daily dependency scan against security advisories that are published on GitHub
+# Weekly dependency scan against security advisories that are published on GitHub
 # but not yet in the GitHub Advisory Database or OSV (so Dependabot may miss them).
 # A failed run means a finding at or above `fail-on`; GitHub emails on scheduled failures.
 on:
   schedule:
-    - cron: '23 6 * * *'  # daily, 06:23 UTC
+    - cron: '23 6 * * 1'  # weekly, Mondays 06:23 UTC
   workflow_dispatch:
 
 permissions:
@@ -16,8 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      # Alpha release; pinned to the v0.1.0a22 commit for supply-chain safety.
-      - uses: limbowatch/limbowatch-action@0dd811000150833e30f8071a43b184fe71a25e7a # v0.1.0a22
+      # Alpha release; pinned to the v0.1.0a23 commit for supply-chain safety.
+      - uses: limbowatch/limbowatch-action@ce923c5949912a7eb4eb71aa5c87acfcca26e129 # v0.1.0a23
         with:
           fail-on: high
       - name: Upload report
