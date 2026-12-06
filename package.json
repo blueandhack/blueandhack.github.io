@@ -26,9 +26,12 @@
     "hexo-server": "^3.0.0"
   },
   "devDependencies": {
-    "@anthropic-ai/sdk": "^1.16.0"
+    "@anthropic-ai/sdk": "^1.17.0"
   },
   "resolutions": {
-    "hexo-renderer-marked/jsdom": "^31.0.1"
+    "hexo-renderer-marked/jsdom": "^31.0.1",
+    "htmlparser2": "^12.0.0",
+    "domutils": "^4.1.2",
+    "dom-serializer": "^3.2.0"
   }
 }
