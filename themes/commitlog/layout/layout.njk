@@ -18,6 +18,8 @@
         if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
         var p = localStorage.getItem('cl-palette');
         if (p && /^[a-z]+$/.test(p) && p !== '{{ theme.palettes[0] }}') document.documentElement.dataset.palette = p;
+        var fs = localStorage.getItem('cl-font-size');
+        if (fs === 'sm' || fs === 'lg') document.documentElement.dataset.fontSize = fs;
       } catch (e) {}
     })();
   </script>
@@ -94,6 +96,7 @@
       go_stats: __('palette.go_stats'), go_about: __('palette.go_about'), random: __('palette.random'),
       toggle_theme: __('palette.toggle_theme'), rss: __('palette.rss'), shortcuts: __('palette.shortcuts'),
       copy: __('post.copy'), copied: __('post.copied'),
+      copyLink: __('header.copy_link'), linkCopied: __('header.link_copied'),
       color: __('palettes.command'),
       commentOne: __('post.comment_one'), commentMany: __('post.comment_many'),
       paletteNames: { ink: __('palettes.ink'), forest: __('palettes.forest'), plum: __('palettes.plum'), ember: __('palettes.ember'), mono: __('palettes.mono') }

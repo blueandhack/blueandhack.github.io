@@ -127,6 +127,28 @@ palettes:
   ember: Ember
   mono: Mono
 
+header:
+  branches: Switch branch
+  all_branches: All branches
+  back_to_top: Back to top
+  copy_link: Copy post link
+  link_copied: Link copied
+  random: Random commit
+  shortcuts: Keyboard shortcuts
+  rss: RSS feed
+  toc: Table of contents
+  switch_lang: Switch language
+  appearance: Appearance
+  theme_mode: Theme
+  theme_auto: Auto
+  theme_light: Light
+  theme_dark: Dark
+  font_size: Text size
+  font_sm: S
+  font_md: M
+  font_lg: L
+  quick_links: Quick actions
+
 translation:
   note: Translated from Chinese by Claude.
   read_original: Read the original

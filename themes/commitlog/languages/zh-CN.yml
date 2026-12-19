@@ -127,6 +127,28 @@ palettes:
   ember: 余烬
   mono: 黑白
 
+header:
+  branches: 切换分支
+  all_branches: 全部分支
+  back_to_top: 返回顶部
+  copy_link: 复制文章链接
+  link_copied: 已复制链接
+  random: 随机文章
+  shortcuts: 键盘快捷键
+  rss: RSS 订阅
+  toc: 文章目录
+  switch_lang: 切换语言
+  appearance: 外观设置
+  theme_mode: 主题
+  theme_auto: 自动
+  theme_light: 浅色
+  theme_dark: 深色
+  font_size: 字号
+  font_sm: 小
+  font_md: 中
+  font_lg: 大
+  quick_links: 快捷入口
+
 translation:
   note: 本文由 Claude 从中文翻译。
   read_original: 阅读原文
