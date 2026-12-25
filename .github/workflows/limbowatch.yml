@@ -16,8 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      # Alpha release; pinned to the v0.1.0a23 commit for supply-chain safety.
-      - uses: limbowatch/limbowatch-action@ce923c5949912a7eb4eb71aa5c87acfcca26e129 # v0.1.0a23
+      # Alpha release; pinned to the v0.1.0a26 commit for supply-chain safety.
+      - uses: limbowatch/limbowatch-action@84ae70dd40e63bffb039c669a011e7d7e07fd6b7 # v0.1.0a26
         with:
           fail-on: high
       - name: Upload report
